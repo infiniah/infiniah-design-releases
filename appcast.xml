@@ -1,6 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Infiniah Design</title>
-  </channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Infiniah Design</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 24 Dec 2026 16:26:02 -0300</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (25)</h2>
+<ul><li><strong>Export, rebuilt</strong><br>Export layers as PNG, SVG and more from one sheet. Each layer remembers its export settings in the file, and Copy as SVG is now in the canvas menu.</li><li><strong>Turn a flow into a video</strong><br>Choose Export App Video to play a prototype flow as a finished video, with the size, frame rate and background you pick.</li><li><strong>Teammates where they really are</strong><br>Cursors and selections now land in the right place, and people stay visible while they edit.</li><li><strong>Teams stay up to date</strong><br>New sectors appear when you come back to the app, and an empty sector no longer hides the sidebar.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-25/Infiniah-Design-1.0.0-25.zip" length="112156025" type="application/octet-stream" sparkle:edSignature="OoEUo4g3bB7fja+Gp2CSKmRsSOBHb8dMIhDDaSi66WcaIpdBpawL5XBFDDkuK5S3ljZGDZnrBEig2Dm/POjvAQ=="/>
+        </item>
+    </channel>
 </rss>
