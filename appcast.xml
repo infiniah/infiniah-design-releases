@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Sat, 26 Dec 2026 12:40:22 -0300</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (26)</h2>
+<ul><li><strong>A new icon</strong><br>The app now wears the infiniah logo in its own colors, from the Dock to the installer.</li><li><strong>Got a code from us?</strong><br>Open Settings, then Account, and redeem it there. The same place shows the plan you are on.</li><li><strong>Ask for more agents in the chat</strong><br>Write that you want several agents and the chat starts them for you. A step that fails and then works is now marked as retried.</li><li><strong>Agents export more</strong><br>Agents can now save your layers as SVG, GIF and MP4, and fills that move keep moving in the file.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-26/Infiniah-Design-1.0.0-26.zip" length="112969183" type="application/octet-stream" sparkle:edSignature="LOQI3EWN5z8U2eB0G5WUgsPufOOeka/d2ThHGyw+bNTz3lwNi22ArqOWL3hGgpj8TrzaPoSBbTjl30+7XZZbDA=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Thu, 24 Dec 2026 16:26:02 -0300</pubDate>
             <sparkle:version>25</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
