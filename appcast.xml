@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Sun, 27 Dec 2026 19:04:37 -0300</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (27)</h2>
+<ul><li><strong>The Design System page keeps up</strong><br>Component pictures now load in the background, so opening the page, scrolling and editing no longer freeze the app in large files.</li><li><strong>Tabs stay clear of the Properties panel</strong><br>With several files open as tabs, the panel on the right now starts below them.</li><li><strong>Lighter previews</strong><br>Slides, libraries, version history and prototypes also draw their pictures in the background.</li><li><strong>The new icon in your Dock</strong><br>If the Dock still shows the old icon after this update, drag it out of the Dock and add the app again.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-27/Infiniah-Design-1.0.0-27.zip" length="113501886" type="application/octet-stream" sparkle:edSignature="LPYftHwletLKm7Li3DP/t/ZZHNIdKrQXQ+Lps3X1yRBrHhOcHFbPSThr875CzCcYkZiXKyzUnKFdjRxZpZoSCQ=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Sat, 26 Dec 2026 12:40:22 -0300</pubDate>
             <sparkle:version>26</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
