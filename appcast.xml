@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Mon, 28 Dec 2026 16:01:02 -0300</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (30)</h2>
+<ul><li><strong>A space of your own</strong><br>Your personal space now has its own projects, and Home shows only the space you have open. Switch between yours and your teams at the top of the sidebar.</li><li><strong>Move designs between projects</strong><br>Choose Move to… in a design&#x27;s menu to take it to another project or team. You see who gains and who loses access before it moves.</li><li><strong>Shared with You</strong><br>Designs that people share with you now wait in one place, even before you open them for the first time.</li><li><strong>More control over teams and your account</strong><br>Owners can rename or delete a team in Members. You can delete your account in Settings, and the files on your Mac stay.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-30/Infiniah-Design-1.0.0-30.zip" length="111969358" type="application/octet-stream" sparkle:edSignature="YNAVFmjPr8izXRaL0WKLpDr60PlRKjOELDCvMd2+f08EynmIOkttoX9w24eY8i4hJfIBoGvZf75lDi1htea0Dg=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Mon, 28 Dec 2026 00:28:18 -0300</pubDate>
             <sparkle:version>29</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
