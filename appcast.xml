@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Wed, 30 Dec 2026 13:34:45 -0300</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (34)</h2>
+<ul><li><strong>Much lighter on memory</strong><br>Designs full of pictures, and many designs open at once, now use a small part of the memory they used before.</li><li><strong>Smooth in big design systems</strong><br>Scrolling through hundreds of colors, numbers and components keeps up with your hand.</li><li><strong>Whole pages in the library</strong><br>A brand guide page shows up complete, not cut into pieces.</li><li><strong>Every device side by side</strong><br>See a screen on iPhone, Android and iPhone Duo in one row, in older versions too.</li><li><strong>Swap a missing font</strong><br>When a design you bring in uses a font you do not have, choose another and it changes everywhere. One undo brings it back.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-34/Infiniah-Design-1.0.0-34.zip" length="127817521" type="application/octet-stream" sparkle:edSignature="0zrQRBqBvvd9g0wTrup/SiepYybz+XsTfe/eYAtxLwXG3lgc6t6c3/UwFIqxAccBA3VRLzybkOHrps2ccABzAQ=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Wed, 30 Dec 2026 09:19:24 -0300</pubDate>
             <sparkle:version>33</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
