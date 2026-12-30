@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Wed, 30 Dec 2026 09:19:24 -0300</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (33)</h2>
+<ul><li><strong>Smoother canvas</strong><br>Moving and zooming around a design does less work, most of all in designs kept in the cloud.</li><li><strong>Lighter while the AI works</strong><br>Tabs you are not looking at rest, the chat only reads what is new, and saving in the cloud no longer holds up your clicks.</li><li><strong>Your cloud edits are safer</strong><br>If a save cannot finish, your changes wait on this Mac and go up when it can.</li><li><strong>No more sudden closing on external screens</strong><br>Some questions could close the app on screens that are not Retina. They open normally now.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-33/Infiniah-Design-1.0.0-33.zip" length="127008707" type="application/octet-stream" sparkle:edSignature="/7NumRpY9dMpA4jIzAc2jUf0rcyIINZ7F4skHGRvphXoV0/4mgmYMlp2CXiuW2E5XJUZE76NQTdn5wmMT3F1BA=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Mon, 28 Dec 2026 16:01:02 -0300</pubDate>
             <sparkle:version>30</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
