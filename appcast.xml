@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Wed, 30 Dec 2026 22:03:36 -0300</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (35)</h2>
+<ul><li><strong>Try the whole app</strong><br>Play starts at the first screen people see and walks through all of them. Long screens scroll, and the bars stay in place.</li><li><strong>Versions of your app</strong><br>Keep each version of your app apart: what you are working on, ideas and what is already out. Pick one at the top of the Flows panel.</li><li><strong>Big designs open faster</strong><br>Files with many screens open and change with far less waiting, and your own pages show in the panel.</li><li><strong>Prototypes that move</strong><br>Animations now play when you try the app, and in the link you share. Moving light keeps moving.</li><li><strong>Mark a screen as ready</strong><br>Tell developers which screens are ready to build. If one changes later, its mark says so.</li><li><strong>Sharing is easier to follow</strong><br>Link settings have their own row, and Send the newest only appears when something changed. You can make a team right from the sidebar.</li><li><strong>Comments from your link</strong><br>What people write on the page you shared shows up as a comment on the right screen. Mark it done, or ask the AI to fix it.</li><li><strong>Private until you say so</strong><br>Sharing starts private. You choose who can open a design, and which part of the app they try.</li><li><strong>Bigger, bolder icons</strong><br>Icons are easier to see everywhere in the app.</li><li><strong>See when the AI is working</strong><br>The chat shows what the AI is doing from the moment you ask, and tells you if closing a design stopped it.</li><li><strong>Deleted things come back</strong><br>Click the name of your design to find anything you or the AI deleted, and bring it back.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-35/Infiniah-Design-1.0.0-35.zip" length="128506710" type="application/octet-stream" sparkle:edSignature="qQIJfeffAUdyOaeKMh4ARARfkVeVSTE1jukxheQX6XULihyLtdZ+GA1LZCgV2Fr0YhSiF4WdvqnnHQZ4wwv/Bg=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Wed, 30 Dec 2026 13:34:45 -0300</pubDate>
             <sparkle:version>34</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
