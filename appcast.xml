@@ -4,6 +4,18 @@
         <title>Infiniah Design</title>
         <item>
             <title>1.0.0</title>
+            <pubDate>Sat, 02 Jan 2027 09:12:49 -0300</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>Infiniah Design 1.0.0 (38)</h2>
+<ul><li><strong>Many designs, far less memory</strong><br>Designs in tabs you are not using now rest, so your Mac stays fast. Click one and it comes back. Its undo history starts again after a rest.</li><li><strong>Chat opens from the text field</strong><br>Open the whole chat right where you type, and close it the same way.</li><li><strong>What the AI needs from you</strong><br>The bell lists every question the AI is waiting on. Click one to answer it.</li><li><strong>Bring designs into a team</strong><br>Choose Add existing on a team page and pick the designs your team should work on.</li><li><strong>Research has its own place</strong><br>What the AI studied before designing sits in the Flows panel, apart from your screens.</li><li><strong>Prototypes that feel finished</strong><br>Going back shows the screen as you left it, sheets close the way they opened, and glass keeps its color.</li></ul>
+]]></description>
+            <enclosure url="https://github.com/infiniah/infiniah-design-releases/releases/download/v1.0.0-38/Infiniah-Design-1.0.0-38.zip" length="128807888" type="application/octet-stream" sparkle:edSignature="u1NOVP2RMzLHfb+yUqIBQt6Zre/+wl/GICr0YekzNPJ5v2VaFuO9yH1ypvzX2A9IG1AjtpMktFvEx4QZ/ZBIDw=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
             <pubDate>Thu, 31 Dec 2026 07:57:20 -0300</pubDate>
             <sparkle:version>37</sparkle:version>
             <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
